@@ -1,0 +1,9 @@
+syntax "cpp" "\.cpp$" "\.h$"
+icolor brightblue "\<(int|float|double|char|void|bool|long|short)\>"
+icolor brightmagenta "\<(if|else|for|while|switch|case|return|break|continue)\>"
+icolor brightcyan "//.*$"
+icolor brightgreen "/\*.*\*/*"
+
+set autoindent
+set tabsize 3
+set linenumbers
